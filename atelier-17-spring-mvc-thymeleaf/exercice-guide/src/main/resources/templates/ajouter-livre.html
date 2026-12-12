@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter un livre</title>
+</head>
+<body>
+    <h1>Ajouter un livre</h1>
+    <form th:action="@{/livres}" th:object="${livre}" method="post">
+        <label>Titre : <input type="text" th:field="*{titre}" /></label><br><br>
+        <label>Auteur : <input type="text" th:field="*{auteur}" /></label><br><br>
+        <button type="submit">Ajouter</button>
+    </form>
+    <a th:href="@{/livres}">Retour à la liste</a>
+</body>
+</html>

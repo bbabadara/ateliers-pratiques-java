@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Liste des livres</title>
+</head>
+<body>
+    <h1>Liste des livres</h1>
+    <a th:href="@{/livres/ajouter}">Ajouter un livre</a>
+
+    <table border="1">
+        <thead>
+            <tr><th>ID</th><th>Titre</th><th>Auteur</th></tr>
+        </thead>
+        <tbody>
+            <!-- TODO : boucle th:each sur les livres -->
+        </tbody>
+    </table>
+</body>
+</html>

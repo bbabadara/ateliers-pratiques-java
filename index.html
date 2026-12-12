@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail — Cours Java POO → Spring Boot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .card-link { transition: transform 0.2s, box-shadow 0.2s; }
+        .card-link:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen">
+
+    <header class="bg-blue-700 text-white">
+        <div class="max-w-5xl mx-auto px-6 py-12">
+            <p class="text-blue-200 text-sm font-semibold uppercase tracking-wider">Cours de programmation Java</p>
+            <h1 class="text-3xl sm:text-4xl font-bold mt-2">Java POO → Architecture par couches → Spring Boot</h1>
+            <p class="mt-3 text-blue-100">20 ateliers pratiques guidés en Java pur (JDK 21+), puis une montée en puissance vers Spring Boot avec Maven. Chaque atelier = un cours détaillé, un exercice guidé et un exercice libre. Fil rouge : bibliothèque numérique.</p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 py-10">
+        <h2 class="text-xl font-bold text-slate-700 mb-6">Choisissez votre atelier</h2>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <!-- Phase 1 : Fondamentaux -->
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4">🟦 Phase 1 — Fondamentaux Java (Java pur, pas de Maven)</div>
+
+            <?php // Ce fichier est statique HTML, les liens sont codés en dur ?>
+
+            <a href="atelier-00-premier-programme/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">00</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Premier programme</h3>
+                <p class="mt-1 text-sm text-slate-500">JDK 21, Hello World, variables, compilation javac/java</p>
+            </a>
+
+            <a href="atelier-01-operateurs-saisie/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">01</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Opérateurs et saisie</h3>
+                <p class="mt-1 text-sm text-slate-500">Scanner, opérateurs arithmétiques, casts</p>
+            </a>
+
+            <a href="atelier-02-structures-controle/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">02</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Structures de contrôle</h3>
+                <p class="mt-1 text-sm text-slate-500">if/else, switch, boucles for/while</p>
+            </a>
+
+            <a href="atelier-03-tableaux-methodes/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">03</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Tableaux et méthodes</h3>
+                <p class="mt-1 text-sm text-slate-500">Tableaux, déclaration de méthodes, surcharge</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 2 — Programmation Orientée Objet (Java pur)</div>
+
+            <a href="atelier-04-classes-objets/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">04</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Classes et objets</h3>
+                <p class="mt-1 text-sm text-slate-500">class, new, this, constructeurs</p>
+            </a>
+
+            <a href="atelier-05-encapsulation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">05</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Encapsulation</h3>
+                <p class="mt-1 text-sm text-slate-500">private, getters/setters, validation</p>
+            </a>
+
+            <a href="atelier-06-heritage/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">06</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Héritage</h3>
+                <p class="mt-1 text-sm text-slate-500">extends, protected, super, constructeur parent</p>
+            </a>
+
+            <a href="atelier-07-polymorphisme/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">07</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Polymorphisme</h3>
+                <p class="mt-1 text-sm text-slate-500">Surcharge, @Override, instanceof, casting</p>
+            </a>
+
+            <a href="atelier-08-classes-abstraites/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">08</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Classes abstraites</h3>
+                <p class="mt-1 text-sm text-slate-500">abstract class, méthode abstraite</p>
+            </a>
+
+            <a href="atelier-09-interfaces/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">09</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Interfaces</h3>
+                <p class="mt-1 text-sm text-slate-500">interface, implements, default, héritage multiple</p>
+            </a>
+
+            <a href="atelier-10-enums-records/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">10</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Enums et Records</h3>
+                <p class="mt-1 text-sm text-slate-500">enum, record (Java 14+), StringBuilder</p>
+            </a>
+
+            <a href="atelier-11-exceptions/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">11</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Exceptions</h3>
+                <p class="mt-1 text-sm text-slate-500">try/catch/finally, exceptions vérifiées/métier</p>
+            </a>
+
+            <a href="atelier-12-collections/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">12</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Collections</h3>
+                <p class="mt-1 text-sm text-slate-500">List, Set, Map, Comparable, Comparator</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 3 — Architecture par couches (Console, Java pur, AVANT Spring)</div>
+
+            <a href="atelier-13-architecture-couches-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">13</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Architecture en couches</h3>
+                <p class="mt-1 text-sm text-slate-500">Modèle, DAO, Service, Menu console (Scanner)</p>
+            </a>
+
+            <a href="atelier-14-persistence-fichier-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">14</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Persistance fichier</h3>
+                <p class="mt-1 text-sm text-slate-500">java.nio.file, CSV, sauvegarde/chargement</p>
+            </a>
+
+            <a href="atelier-15-projet-bibliotheque-console/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">15</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Projet Bibliothèque (console)</h3>
+                <p class="mt-1 text-sm text-slate-500">Fil rouge complet en Java pur, menu avec rôles</p>
+            </a>
+
+            <div class="col-span-full md:col-span-3 bg-slate-200 p-4 rounded-lg font-bold text-slate-700 mb-4 mt-6">🟦 Phase 4 — Spring Boot (Maven requis)</div>
+
+            <a href="atelier-16-spring-initiation/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">16</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Initiation Spring Boot</h3>
+                <p class="mt-1 text-sm text-slate-500">Maven, @SpringBootApplication, conteneur IoC, @Autowired</p>
+            </a>
+
+            <a href="atelier-17-spring-mvc-thymeleaf/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">17</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Spring MVC + Thymeleaf</h3>
+                <p class="mt-1 text-sm text-slate-500">@Controller, vues Thymeleaf, formulaires</p>
+            </a>
+
+            <a href="atelier-18-spring-data-jpa/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">18</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Spring Data JPA</h3>
+                <p class="mt-1 text-sm text-slate-500">@Entity, JpaRepository, base H2 embarquée</p>
+            </a>
+
+            <a href="atelier-19-api-rest-spring/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">19</span>
+                <h3 class="mt-3 font-semibold text-slate-800">API REST Spring</h3>
+                <p class="mt-1 text-sm text-slate-500">@RestController, JSON, codes HTTP, Jackson</p>
+            </a>
+
+            <a href="atelier-20-spring-security/exercice-guide/README.md" class="card-link block bg-white rounded-xl shadow-sm border border-slate-200 p-5">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700 font-bold text-sm">20</span>
+                <h3 class="mt-3 font-semibold text-slate-800">Spring Security</h3>
+                <p class="mt-1 text-sm text-slate-500">Authentification, rôles, protection d'endpoints</p>
+            </a>
+
+            <div class="mt-10 bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+                <h2 class="text-lg font-bold text-slate-700">🏛️ Projet final — Bibliothèque numérique (Spring Boot)</h2>
+                <p class="mt-2 text-slate-600">L'application complète avec toutes les notions : authentification, rôles, CRUD, emprunts, statistiques, API REST et interface Thymeleaf.</p>
+                <a href="bibliotheque-spring/README.md" class="mt-4 inline-block bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-blue-700 transition">Voir le projet final</a>
+            </div>
+
+            <p class="mt-10 text-center text-sm text-slate-400">
+                Prérequis : JDK 21+. Pour les ateliers 16-20 : Maven 3.9+.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>
