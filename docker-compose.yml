@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  # Conteneur Java avec JDK 21 et Maven
+  java:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./:/workspace/
+    working_dir: /workspace
+    tty: true
+    stdin_open: true
+
+volumes:
